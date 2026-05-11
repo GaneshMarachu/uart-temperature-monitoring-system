@@ -62,9 +62,14 @@ The project was simulated and verified before FPGA hardware implementation.
 
 ## Project Images
 
-(Add project images/screenshots here)
 
----
+ <img width="717" height="1600" alt="Image" src="https://github.com/user-attachments/assets/3e4030a2-e579-443e-a2de-1fa2a883f514" />
+ 
+ 
+<img width="900" height="1600" alt="Image" src="https://github.com/user-attachments/assets/2b0c0854-c81a-41fd-af42-c04e46d4b5cc" />
+
+
+<img width="900" height="1600" alt="Image" src="https://github.com/user-attachments/assets/0dfa05bc-1afe-4c43-9c6b-a3d81bd5c2bb" />
 
 ## Author
 Ganesh Marachu
